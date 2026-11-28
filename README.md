@@ -75,3 +75,10 @@ bag returned by `extractErrorProperties`.
 Both functions return a properties object with a `null` prototype, so a custom
 field named `constructor` or `hasOwnProperty` cannot shadow anything on the
 result.
+
+## Design notes
+
+The window stores values eagerly rather than keeping running aggregates. Running
+sums drift with floating point over long streams, and recomputing from a small
+buffer is cheap enough that the drift is not worth the speed.
+
