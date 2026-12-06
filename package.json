@@ -1,6 +1,6 @@
 {
   "name": "error-property-extractor-ts",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Pull the non-standard enumerable properties off an Error instance so they can be serialised into structured logs.",
   "type": "module",
   "main": "src/index.js",
